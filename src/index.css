@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Parisienne&display=swap");
+
+:root {
+  --red-950: #230006;
+  --red-900: #3d050b;
+  --red-850: #58070d;
+  --red-800: #760d14;
+  --cream-50: #fff8eb;
+  --cream-100: #f9edcf;
+  --cream-200: #ead6a8;
+  --rose-200: #ffb6bd;
+  --rose-300: #f48a96;
+  --gold-300: #d8bb72;
+  --gold-500: #a1782f;
+  --ink: #2e130f;
+  --shadow-red: rgba(22, 0, 4, 0.56);
+  --glow-cream: rgba(255, 244, 214, 0.42);
+  --glow-rose: rgba(255, 161, 177, 0.3);
+  --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-script: "Parisienne", "Brush Script MT", cursive;
+
+  font-family: var(--font-body);
+  color: var(--cream-50);
+  background: var(--red-950);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--red-950);
+}
+
+body {
+  min-height: 100svh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--cream-100);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
